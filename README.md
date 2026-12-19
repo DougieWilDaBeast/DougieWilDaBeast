@@ -38,8 +38,8 @@ A persistent medieval world of mortal AI lives. Ordinary behaviour is determinis
 <sub>Python · FastAPI · Claude API with offline fallbacks · SQLite telemetry · pytest</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/DougieWilDaBeast/earth-kings-public"><img src="https://raw.githubusercontent.com/DougieWilDaBeast/earth-kings-public/main/images/fight.gif" alt="A company of three fights a pack of wolves on a wooded rise, at an isometric angle"></a>
-<h4><a href="https://github.com/DougieWilDaBeast/earth-kings-public">Earth Kings</a></h4>
+<a href="https://github.com/douglas-brothers-projects/earth-kings-public"><img src="https://raw.githubusercontent.com/douglas-brothers-projects/earth-kings-public/main/images/fight.gif" alt="A company of three fights a pack of wolves on a wooded rise, at an isometric angle"></a>
+<h4><a href="https://github.com/douglas-brothers-projects/earth-kings-public">Earth Kings</a></h4>
 A tactical RPG in a hostile world where characters die for good, made by two of us. The first twenty floors of the Tower play end to end. <a href="https://willjkdouglas.itch.io/earth-kings">Play it free in your browser</a>.<br>
 <sub>Godot 4 · GDScript · headless test suites</sub>
 </td>

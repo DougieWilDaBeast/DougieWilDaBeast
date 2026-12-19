@@ -1,6 +1,6 @@
 ## Hi, I'm Will 👋
 
-I'm an electronic engineer who builds AI that runs on real hardware. My background is NPU and edge inference: I built and maintain a demo platform that runs AI workloads side by side on the NPU, CPU and GPU across up to six machines at once, and I've triaged around 150 third-party AI apps for NPU support.
+I'm an electronic engineer who builds AI that runs on real hardware. My background is NPU and edge inference: I built a demo platform that ran AI workloads side by side on the NPU, CPU and GPU across up to 14 devices at once (laptops, desktops and tablets, plus several phones connected at the same time). I've triaged around 150 third-party AI apps for NPU support and got other projects running on the NPU as well.
 
 I'm the founder of [**WillToForge**](https://github.com/WillToForge) ([willtoforge.com](https://willtoforge.com)), my label for small, private apps: no accounts, no ads, no tracking. Most of what I make uses AI as a part, not a gimmick: deterministic code first, models called only where they earn their place, every answer checked before it's used, and the numbers (cost, tokens, what passed) measured rather than guessed.
 

@@ -8,7 +8,7 @@ I'm the founder of [**WillToForge**](https://github.com/WillToForge) ([willtofor
 
 ### Shipped apps
 
-- [**Eisenhower Matrix**](https://willtoforge.com/eisenhower-matrix/): an offline-first to-do app on the urgent / important grid, in 11 languages. Free on [Google Play](https://play.google.com/store/apps/details?id=com.willjkdouglas.eisenhower_matrix) and the [App Store](https://apps.apple.com/app/id6839258150).
+- [**Eisenhower Matrix**](https://willtoforge.com/eisenhower-matrix/): an offline-first to-do app on the urgent / important grid, in 73 languages. Free on [Google Play](https://play.google.com/store/apps/details?id=com.willjkdouglas.eisenhower_matrix) and the [App Store](https://apps.apple.com/app/id6839258150).
 - [**Burnpage**](https://willtoforge.com/burnpage/): a private writing app. Type it, say it or write it by hand, then keep the page or watch it burn away for good. On the [App Store](https://apps.apple.com/app/id6846055578). [How it's built](https://github.com/DougieWilDaBeast/burn-notes-public).
 
 ### What I'm building
@@ -24,8 +24,8 @@ A real-life RPG where you are the character: a graph of real skills, AI-written 
 <sub>TypeScript · Fastify · React PWA · Claude and open-weight models behind one provider interface · SQLite</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/WillToForge/brick-launcher-public"><img src="https://raw.githubusercontent.com/WillToForge/brick-launcher-public/main/images/four-screens.png" alt="Four Brick screens: the sleep screen, the digest card, the digest as one line per person, and a spoken answer from Ask"></a>
-<h4><a href="https://github.com/WillToForge/brick-launcher-public">Brick</a></h4>
+<a href="https://github.com/WillToForge/brick-launcher-public"><img src="https://raw.githubusercontent.com/WillToForge/brick-launcher-public/main/images/four-screens.png" alt="Four Bollard screens: the sleep screen, the digest card, the digest as one line per person, and a spoken answer from Ask"></a>
+<h4><a href="https://github.com/WillToForge/brick-launcher-public">Bollard</a></h4>
 An Android home screen that makes a smartphone calm: seven keys, a digest that folds every notification into one line per person, and an AI layer that waits until you ask. In daily use.<br>
 <sub>Plain Java, ~120 KB APK · emergency rules tested on 73 labelled cases · simulated users on emulators</sub>
 </td>
